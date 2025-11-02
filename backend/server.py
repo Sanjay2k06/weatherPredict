@@ -22,7 +22,7 @@ db = client[os.environ['DB_NAME']]
 
 # Configure Gemini AI
 genai.configure(api_key=os.environ['GEMINI_API_KEY'])
-model = genai.GenerativeModel('gemini-1.5-flash')
+model = genai.GenerativeModel('gemini-pro')
 
 # OpenWeatherMap API
 OWM_API_KEY = os.environ['OWM_API_KEY']
